@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e4">
+  <title>学术 · Academic — xiaoyao.su</title>
+  <meta name="description" content="Наука — философия права, системные исследования, формализация права на Lean 4. 学术：法哲学、系统论、法律的形式化。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>
+  (function () {
+    var d = document.documentElement;
+    try {
+      var l = localStorage.getItem('xy-lang');
+      if (!l) {
+        var n = (navigator.language || 'zh').toLowerCase();
+        l = n.indexOf('ru') === 0 ? 'ru' : n.indexOf('zh') === 0 ? 'zh' : 'en';
+      }
+      d.setAttribute('data-lang', l);
+      d.setAttribute('lang', l === 'zh' ? 'zh-CN' : l);
+    } catch (e) {}
+  })();
+  </script>
+</head>
+<body id="top">
+  <a class="skip" href="#main"><span class="l-zh">跳到正文</span><span class="l-ru">К содержанию</span><span class="l-en">Skip to content</span></a>
+
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="wordmark" href="index.html">xiaoyao<em>.su</em></a>
+      <nav class="nav" aria-label="Разделы">
+        <a href="index.html"><span class="l-zh">首页</span><span class="l-ru">Главная</span><span class="l-en">Home</span></a>
+        <a href="academic.html" aria-current="page"><span class="l-zh">学术</span><span class="l-ru">Наука</span><span class="l-en">Academic</span></a>
+        <a href="tech.html"><span class="l-zh">技术</span><span class="l-ru">Технологии</span><span class="l-en">Tech</span></a>
+        <a href="notes.html"><span class="l-zh">笔记</span><span class="l-ru">Заметки</span><span class="l-en">Notes</span></a>
+        <a href="about.html"><span class="l-zh">关于</span><span class="l-ru">О себе</span><span class="l-en">About</span></a>
+      </nav>
+      <div class="controls">
+        <div class="lang" role="group" aria-label="Язык / 语言 / Language">
+          <button type="button" data-lang-set="zh" aria-pressed="true" aria-label="中文">中</button>
+          <button type="button" data-lang-set="ru" aria-pressed="false" aria-label="Русский">Ру</button>
+          <button type="button" data-lang-set="en" aria-pressed="false" aria-label="English">En</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-head">
+      <div class="wrap">
+        <p class="kicker">НАУКА · 学术 · ACADEMIC</p>
+        <h1><span class="l-zh">学术</span><span class="l-ru">Наука</span><span class="l-en">Academic</span></h1>
+        <p class="page-desc">
+          <span class="l-zh">法哲学与系统论哲学。研究法律如何被写清楚——包括用 Lean 4 做形式化与机器验证。</span>
+          <span class="l-ru">Философия права и философия системных исследований. О том, как ясно записать норму — в том числе на Lean 4.</span>
+          <span class="l-en">Philosophy of law and systems research. On how to write norms clearly — including in Lean 4.</span>
+        </p>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <section class="block">
+        <h2><span class="l-zh">研究方向</span><span class="l-ru">Направления</span><span class="l-en">Research areas</span></h2>
+        <ul class="topics">
+          <li class="topic">
+            <h3><span class="l-zh">法哲学</span><span class="l-ru">Философия права</span><span class="l-en">Philosophy of law</span></h3>
+            <p>
+              <span class="l-zh">法律、规范与理由的哲学问题。</span>
+              <span class="l-ru">Философские вопросы права, норм и оснований.</span>
+              <span class="l-en">Philosophical questions about law, norms and reasons.</span>
+            </p>
+          </li>
+          <li class="topic">
+            <h3><span class="l-zh">系统论哲学</span><span class="l-ru">Философия системных исследований</span><span class="l-en">Philosophy of systems research</span></h3>
+            <p>
+              <span class="l-zh">系统论与系统研究的方法论。</span>
+              <span class="l-ru">Системный подход и методология системных исследований.</span>
+              <span class="l-en">Systems theory and the methodology of systems research.</span>
+            </p>
+          </li>
+          <li class="topic">
+            <h3><span class="l-zh">法律的形式化</span><span class="l-ru">Формализация права</span><span class="l-en">Formalising law</span></h3>
+            <p>
+              <span class="l-zh">用 Lean 4 对成文法做形式化建模与立法验证（lean-cn-law）。</span>
+              <span class="l-ru">Формализация и законодательная верификация статутного права на Lean 4 (lean-cn-law).</span>
+              <span class="l-en">Lean 4 formalisation and legislative verification of statutory law (lean-cn-law).</span>
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="block">
+        <h2><span class="l-zh">学术项目</span><span class="l-ru">Проекты</span><span class="l-en">Projects</span></h2>
+        <ol class="projects">
+          <li class="project">
+            <div>
+              <h3><a href="https://lean-cn-law.com/" target="_blank" rel="noopener">LEAN-CHINA-LAW</a></h3>
+              <p class="project-meta">Lean 4 · Apache-2.0 · community</p>
+              <p class="project-desc">
+                <span class="l-zh">中国法律体系的形式化建模与立法验证：把成文法写成 Lean 4 里可被机器检验的定义与定理。</span>
+                <span class="l-ru">Формализация правовой системы Китая и законодательная верификация: нормы — как машинно-проверяемые определения и теоремы на Lean 4.</span>
+                <span class="l-en">Lean 4 formalisation and machine-checked legislative verification of PRC statutory law.</span>
+              </p>
+            </div>
+            <ul class="project-links">
+              <li><a href="https://lean-cn-law.com/" target="_blank" rel="noopener">lean-cn-law.com ↗</a></li>
+              <li><a href="https://github.com/lean-cn-law/lean-cn-law" target="_blank" rel="noopener">GitHub ↗</a></li>
+            </ul>
+          </li>
+          <li class="project">
+            <div>
+              <h3><a href="https://lean-cn-law.com/lean4terms/zh-CN/" target="_blank" rel="noopener">lean4terms</a></h3>
+              <p class="project-meta">Lean 4 · Z3 · Apache-2.0</p>
+              <p class="project-desc">
+                <span class="l-zh">企业协议与平台规则的形式化研究：用 Lean 4 + Z3 找出条款冲突、构造反例并验证修订。</span>
+                <span class="l-ru">Формализация корпоративных соглашений и правил платформ: конфликты норм, контрпримеры и проверенные поправки — Lean 4 + Z3.</span>
+                <span class="l-en">Formal verification of enterprise agreements and platform rules with Lean 4 and Z3 — rule conflicts, counterexamples, verified revisions.</span>
+              </p>
+            </div>
+            <ul class="project-links">
+              <li><a href="https://lean-cn-law.com/lean4terms/zh-CN/" target="_blank" rel="noopener">исследование ↗</a></li>
+              <li><a href="https://github.com/lean-cn-law/lean4terms" target="_blank" rel="noopener">GitHub ↗</a></li>
+            </ul>
+          </li>
+        </ol>
+      </section>
+
+      <section class="block">
+        <h2><span class="l-zh">论文与报告</span><span class="l-ru">Публикации и доклады</span><span class="l-en">Papers &amp; talks</span></h2>
+        <p class="empty">
+          <span class="l-zh">正在整理，之后会放上来。</span>
+          <span class="l-ru">Готовится — скоро появится.</span>
+          <span class="l-en">In progress — coming soon.</span>
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <p>© 2026 Макс · xiaoyao.su</p>
+      <p><a href="mailto:xiaoyao_TX@126.com">xiaoyao_TX@126.com</a> · <a href="https://github.com/Ningqifeng2026" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

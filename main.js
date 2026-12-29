@@ -1,9 +1,7 @@
-/* xiaoyao.su — language + theme switching */
+/* xiaoyao.su — language switching (zh / ru / en), persisted across pages */
 (function () {
   var root = document.documentElement;
   var LANGS = { zh: 'zh-CN', ru: 'ru', en: 'en' };
-
-  /* ---------- language ---------- */
   var langBtns = Array.prototype.slice.call(document.querySelectorAll('[data-lang-set]'));
 
   function setLang(lang, save) {
@@ -25,29 +23,4 @@
   });
 
   setLang(root.getAttribute('data-lang') || 'zh', false);
-
-  /* ---------- theme ---------- */
-  var themeBtn = document.getElementById('theme-btn');
-  var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
-
-  function isDark() {
-    var t = root.getAttribute('data-theme');
-    if (t === 'dark') { return true; }
-    if (t === 'light') { return false; }
-    return !!(mq && mq.matches);
-  }
-
-  function syncThemeBtn() {
-    if (themeBtn) { themeBtn.setAttribute('aria-pressed', String(isDark())); }
-  }
-
-  if (themeBtn) {
-    syncThemeBtn();
-    themeBtn.addEventListener('click', function () {
-      var next = isDark() ? 'light' : 'dark';
-      root.setAttribute('data-theme', next);
-      try { localStorage.setItem('xy-theme', next); } catch (e) {}
-      syncThemeBtn();
-    });
-  }
 })();

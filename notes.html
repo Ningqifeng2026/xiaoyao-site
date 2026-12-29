@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e4">
+  <title>笔记 · Notes — xiaoyao.su</title>
+  <meta name="description" content="Заметки и статьи — xiaoyao.su. 笔记：文章、随笔与整理。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>
+  (function () {
+    var d = document.documentElement;
+    try {
+      var l = localStorage.getItem('xy-lang');
+      if (!l) {
+        var n = (navigator.language || 'zh').toLowerCase();
+        l = n.indexOf('ru') === 0 ? 'ru' : n.indexOf('zh') === 0 ? 'zh' : 'en';
+      }
+      d.setAttribute('data-lang', l);
+      d.setAttribute('lang', l === 'zh' ? 'zh-CN' : l);
+    } catch (e) {}
+  })();
+  </script>
+</head>
+<body id="top">
+  <a class="skip" href="#main"><span class="l-zh">跳到正文</span><span class="l-ru">К содержанию</span><span class="l-en">Skip to content</span></a>
+
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="wordmark" href="index.html">xiaoyao<em>.su</em></a>
+      <nav class="nav" aria-label="Разделы">
+        <a href="index.html"><span class="l-zh">首页</span><span class="l-ru">Главная</span><span class="l-en">Home</span></a>
+        <a href="academic.html"><span class="l-zh">学术</span><span class="l-ru">Наука</span><span class="l-en">Academic</span></a>
+        <a href="tech.html"><span class="l-zh">技术</span><span class="l-ru">Технологии</span><span class="l-en">Tech</span></a>
+        <a href="notes.html" aria-current="page"><span class="l-zh">笔记</span><span class="l-ru">Заметки</span><span class="l-en">Notes</span></a>
+        <a href="about.html"><span class="l-zh">关于</span><span class="l-ru">О себе</span><span class="l-en">About</span></a>
+      </nav>
+      <div class="controls">
+        <div class="lang" role="group" aria-label="Язык / 语言 / Language">
+          <button type="button" data-lang-set="zh" aria-pressed="true" aria-label="中文">中</button>
+          <button type="button" data-lang-set="ru" aria-pressed="false" aria-label="Русский">Ру</button>
+          <button type="button" data-lang-set="en" aria-pressed="false" aria-label="English">En</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-head">
+      <div class="wrap">
+        <p class="kicker">ЗАМЕТКИ · 笔记 · NOTES</p>
+        <h1><span class="l-zh">笔记</span><span class="l-ru">Заметки</span><span class="l-en">Notes</span></h1>
+        <p class="page-desc">
+          <span class="l-zh">文章、随笔与整理。</span>
+          <span class="l-ru">Статьи, заметки и наброски.</span>
+          <span class="l-en">Articles, notes and drafts.</span>
+        </p>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <section class="block">
+        <p class="empty">
+          <span class="l-zh">还没有内容——正在整理，之后会慢慢放上来。</span>
+          <span class="l-ru">Пока пусто — всё ещё собираю материалы.</span>
+          <span class="l-en">Nothing here yet — putting things together.</span>
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <p>© 2026 Макс · xiaoyao.su</p>
+      <p><a href="mailto:xiaoyao_TX@126.com">xiaoyao_TX@126.com</a> · <a href="https://github.com/Ningqifeng2026" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

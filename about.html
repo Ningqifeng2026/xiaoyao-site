@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f1e4">
+  <title>关于 · About — xiaoyao.su</title>
+  <meta name="description" content="О себе — Макс, студент философского факультета МГУ. 关于：个人简介与联系方式。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script>
+  (function () {
+    var d = document.documentElement;
+    try {
+      var l = localStorage.getItem('xy-lang');
+      if (!l) {
+        var n = (navigator.language || 'zh').toLowerCase();
+        l = n.indexOf('ru') === 0 ? 'ru' : n.indexOf('zh') === 0 ? 'zh' : 'en';
+      }
+      d.setAttribute('data-lang', l);
+      d.setAttribute('lang', l === 'zh' ? 'zh-CN' : l);
+    } catch (e) {}
+  })();
+  </script>
+</head>
+<body id="top">
+  <a class="skip" href="#main"><span class="l-zh">跳到正文</span><span class="l-ru">К содержанию</span><span class="l-en">Skip to content</span></a>
+
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="wordmark" href="index.html">xiaoyao<em>.su</em></a>
+      <nav class="nav" aria-label="Разделы">
+        <a href="index.html"><span class="l-zh">首页</span><span class="l-ru">Главная</span><span class="l-en">Home</span></a>
+        <a href="academic.html"><span class="l-zh">学术</span><span class="l-ru">Наука</span><span class="l-en">Academic</span></a>
+        <a href="tech.html"><span class="l-zh">技术</span><span class="l-ru">Технологии</span><span class="l-en">Tech</span></a>
+        <a href="notes.html"><span class="l-zh">笔记</span><span class="l-ru">Заметки</span><span class="l-en">Notes</span></a>
+        <a href="about.html" aria-current="page"><span class="l-zh">关于</span><span class="l-ru">О себе</span><span class="l-en">About</span></a>
+      </nav>
+      <div class="controls">
+        <div class="lang" role="group" aria-label="Язык / 语言 / Language">
+          <button type="button" data-lang-set="zh" aria-pressed="true" aria-label="中文">中</button>
+          <button type="button" data-lang-set="ru" aria-pressed="false" aria-label="Русский">Ру</button>
+          <button type="button" data-lang-set="en" aria-pressed="false" aria-label="English">En</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <header class="page-head">
+      <div class="wrap">
+        <p class="kicker">О СЕБЕ · 关于 · ABOUT</p>
+        <h1><span class="l-zh">关于</span><span class="l-ru">О себе</span><span class="l-en">About</span></h1>
+        <p class="page-desc">
+          <span class="l-zh">简短地介绍一下自己。</span>
+          <span class="l-ru">Коротко о себе.</span>
+          <span class="l-en">A few words about me.</span>
+        </p>
+      </div>
+    </header>
+
+    <div class="wrap">
+      <section class="block">
+        <div class="prose">
+          <p class="l-zh">我是 Макс，莫斯科国立罗蒙诺索夫大学哲学系学生，方向是法哲学与系统论研究。</p>
+          <p class="l-ru">Я Макс — студент философского факультета МГУ имени М. В. Ломоносова, специализируюсь на философии права и философии системных исследований.</p>
+          <p class="l-en">I’m Max, a philosophy student at Lomonosov Moscow State University, specialising in the philosophy of law and systems research.</p>
+
+          <p class="l-zh">我的工作都围绕一个词：<i lang="ru">ясно</i>，清楚。把含混的条文写成 Lean 4 里机器可检验的定义，把陌生的语言变成点一下就能读懂的工具，把零散的证据整理成可复现的语料。</p>
+          <p class="l-ru">Всё, что я делаю, — вокруг одного слова: «ясно». Размытые нормы превращаю в машинно-проверяемые определения на Lean 4, незнакомый язык — в инструмент, понятный с первого клика, а разрозненные свидетельства — в воспроизводимый корпус.</p>
+          <p class="l-en">Everything I make revolves around one word: <i lang="ru">ясно</i> — “clear”. Vague statutes become machine-checked Lean 4 definitions; an unfamiliar language becomes a tool you understand at a click; scattered evidence becomes a reproducible corpus.</p>
+
+          <p class="l-zh">目前在做的有：lean-cn-law（中国法律体系的 Lean 4 形式化与立法验证）、oldrus（古俄语形态学引擎）、Yasno 俄语学习工具系列，以及 AnnaSeed。</p>
+          <p class="l-ru">Сейчас это lean-cn-law (формализация и законодательная верификация права КНР на Lean 4), oldrus (морфология древнерусского языка), линейка инструментов Yasno для русского языка и AnnaSeed.</p>
+          <p class="l-en">Right now that means lean-cn-law (Lean 4 formalisation and legislative verification of PRC law), oldrus (Old Russian morphology), the Yasno suite for Russian, and AnnaSeed.</p>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2><span class="l-zh">简要信息</span><span class="l-ru">Коротко</span><span class="l-en">Facts</span></h2>
+        <dl class="facts">
+          <dt><span class="l-zh">教育</span><span class="l-ru">Образование</span><span class="l-en">Education</span></dt>
+          <dd>
+            <span class="l-zh">莫斯科国立罗蒙诺索夫大学，哲学系</span>
+            <span class="l-ru">МГУ имени М. В. Ломоносова, философский факультет</span>
+            <span class="l-en">Lomonosov Moscow State University, Faculty of Philosophy</span>
+          </dd>
+          <dt><span class="l-zh">方向</span><span class="l-ru">Направление</span><span class="l-en">Field</span></dt>
+          <dd>
+            <span class="l-zh">法哲学 · 系统论</span>
+            <span class="l-ru">Философия права · системные исследования</span>
+            <span class="l-en">Philosophy of law · systems research</span>
+          </dd>
+          <dt><span class="l-zh">城市</span><span class="l-ru">Город</span><span class="l-en">City</span></dt>
+          <dd>
+            <span class="l-zh">莫斯科</span>
+            <span class="l-ru">Москва</span>
+            <span class="l-en">Moscow</span>
+          </dd>
+          <dt><span class="l-zh">语言</span><span class="l-ru">Языки</span><span class="l-en">Languages</span></dt>
+          <dd>中文 · Русский · English</dd>
+        </dl>
+      </section>
+
+      <section class="block">
+        <h2><span class="l-zh">联系</span><span class="l-ru">Связь</span><span class="l-en">Contact</span></h2>
+        <p class="contact-mail"><a class="email" href="mailto:xiaoyao_TX@126.com">xiaoyao_TX@126.com</a></p>
+        <ul class="contact-list">
+          <li><a href="https://github.com/Ningqifeng2026" target="_blank" rel="noopener">GitHub · @Ningqifeng2026 ↗</a></li>
+          <li><a href="https://lean-cn-law.com/" target="_blank" rel="noopener">lean-cn-law.com ↗</a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot-in">
+      <p>© 2026 Макс · xiaoyao.su</p>
+      <p><a href="mailto:xiaoyao_TX@126.com">xiaoyao_TX@126.com</a> · <a href="https://github.com/Ningqifeng2026" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
