@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f1e4">
   <title>关于 · About — xiaoyao.su</title>
-  <meta name="description" content="О себе — Макс, студент философского факультета МГУ. 关于：个人简介与联系方式。">
+  <meta name="description" content="О себе — 逍遥的个人说明书：哲学、经历、爱好与联系方式。">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <script>
@@ -33,15 +33,14 @@
         <a href="index.html"><span class="l-zh">首页</span><span class="l-ru">Главная</span><span class="l-en">Home</span></a>
         <a href="academic.html"><span class="l-zh">学术</span><span class="l-ru">Наука</span><span class="l-en">Academic</span></a>
         <a href="tech.html"><span class="l-zh">技术</span><span class="l-ru">Технологии</span><span class="l-en">Tech</span></a>
+        <a href="experience.html"><span class="l-zh">经历</span><span class="l-ru">Опыт</span><span class="l-en">Experience</span></a>
         <a href="notes.html"><span class="l-zh">笔记</span><span class="l-ru">Заметки</span><span class="l-en">Notes</span></a>
         <a href="about.html" aria-current="page"><span class="l-zh">关于</span><span class="l-ru">О себе</span><span class="l-en">About</span></a>
       </nav>
-      <div class="controls">
-        <div class="lang" role="group" aria-label="Язык / 语言 / Language">
-          <button type="button" data-lang-set="zh" aria-pressed="true" aria-label="中文">中</button>
-          <button type="button" data-lang-set="ru" aria-pressed="false" aria-label="Русский">Ру</button>
-          <button type="button" data-lang-set="en" aria-pressed="false" aria-label="English">En</button>
-        </div>
+      <div class="lang" role="group" aria-label="Язык">
+        <button type="button" data-lang-set="zh" aria-pressed="true">中</button>
+        <button type="button" data-lang-set="ru" aria-pressed="false">Ру</button>
+        <button type="button" data-lang-set="en" aria-pressed="false">En</button>
       </div>
     </div>
   </header>
@@ -52,19 +51,21 @@
         <p class="kicker">О СЕБЕ · 关于 · ABOUT</p>
         <h1><span class="l-zh">关于</span><span class="l-ru">О себе</span><span class="l-en">About</span></h1>
         <p class="page-desc">
-          <span class="l-zh">简短地介绍一下自己。</span>
-          <span class="l-ru">Коротко о себе.</span>
-          <span class="l-en">A few words about me.</span>
+          <span class="l-zh">「逍遥的个人说明书」——你想知道的关于我的一切。</span>
+          <span class="l-ru">«Инструкция по эксплуатации 逍遥» — всё, что стоит обо мне знать.</span>
+          <span class="l-en">The 逍遥 user manual — everything worth knowing about me.</span>
         </p>
       </div>
     </header>
 
     <div class="wrap">
+      <!-- 简短版 -->
       <section class="block">
+        <h2><span class="l-zh">简短版</span><span class="l-ru">Коротко</span><span class="l-en">In short</span></h2>
         <div class="prose">
-          <p class="l-zh">我是 Макс，莫斯科国立罗蒙诺索夫大学哲学系学生，方向是法哲学与系统论研究。</p>
-          <p class="l-ru">Я Макс — студент философского факультета МГУ имени М. В. Ломоносова, специализируюсь на философии права и философии системных исследований.</p>
-          <p class="l-en">I’m Max, a philosophy student at Lomonosov Moscow State University, specialising in the philosophy of law and systems research.</p>
+          <p class="l-zh">我是 Макс，也叫逍遥。莫斯科国立罗蒙诺索夫大学哲学系学生，政治哲学、法哲学与伦理学方向；中学生哲学大会（SSPC）多届主创，拿过 SSPC7 学术奖；中文维基百科的长期编辑，前网易内容 / 产品实习生，「大连逍遥游」创始人，AI 论文检测项目「拾遗补阙」（Asteria Ethics Lab，asteriaethicslab.top）创始人。</p>
+          <p class="l-ru">Я Макс, можно просто 逍遥 (Сяояо). Студент философского факультета МГУ имени М. В. Ломоносова — политическая философия, философия права, этика; многократный соорганизатор Молодёжной философской конференции SSPC, лауреат премии SSPC7; давний редактор китайской Википедии, бывший стажёр NetEase (контент / продукт), основатель «Далянь Сяояоу» и проекта «Шии Буцюэ» (Asteria Ethics Lab, asteriaethicslab.top) — ИИ-проверка академических работ.</p>
+          <p class="l-en">I’m Max, also known as 逍遥 (Xiaoyao). A philosophy student at Lomonosov Moscow State University — political philosophy, philosophy of law and ethics; multiple-time organiser of the High-School Philosophy Conference (SSPC) and SSPC7 awardee; long-time editor of Chinese Wikipedia, former NetEase content / product intern, founder of Dalian Xiaoyaoyou and of Shiyi Buque (拾遗补阙, Asteria Ethics Lab, asteriaethicslab.top) — an AI academic-paper checker.</p>
 
           <p class="l-zh">我的工作都围绕一个词：<i lang="ru">ясно</i>，清楚。把含混的条文写成 Lean 4 里机器可检验的定义，把陌生的语言变成点一下就能读懂的工具，把零散的证据整理成可复现的语料。</p>
           <p class="l-ru">Всё, что я делаю, — вокруг одного слова: «ясно». Размытые нормы превращаю в машинно-проверяемые определения на Lean 4, незнакомый язык — в инструмент, понятный с первого клика, а разрозненные свидетельства — в воспроизводимый корпус.</p>
@@ -76,30 +77,259 @@
         </div>
       </section>
 
+      <!-- 基本的我 -->
       <section class="block">
-        <h2><span class="l-zh">简要信息</span><span class="l-ru">Коротко</span><span class="l-en">Facts</span></h2>
+        <h2><span class="l-zh">基本的我</span><span class="l-ru">Основное</span><span class="l-en">The basics</span></h2>
         <dl class="facts">
+          <dt><span class="l-zh">名字</span><span class="l-ru">Имя</span><span class="l-en">Name</span></dt>
+          <dd><span class="l-zh">逍遥（Макс）</span><span class="l-ru">逍遥 (Макс)</span><span class="l-en">逍遥 (Max)</span></dd>
+          <dt><span class="l-zh">出生</span><span class="l-ru">Год рождения</span><span class="l-en">Born</span></dt>
+          <dd>2007</dd>
           <dt><span class="l-zh">教育</span><span class="l-ru">Образование</span><span class="l-en">Education</span></dt>
           <dd>
-            <span class="l-zh">莫斯科国立罗蒙诺索夫大学，哲学系</span>
-            <span class="l-ru">МГУ имени М. В. Ломоносова, философский факультет</span>
-            <span class="l-en">Lomonosov Moscow State University, Faculty of Philosophy</span>
+            <span class="l-zh">莫斯科国立罗蒙诺索夫大学 · 哲学 · 本科在读（2026.9 起）</span>
+            <span class="l-ru">МГУ имени М. В. Ломоносова · философия · бакалавриат (с сентября 2026)</span>
+            <span class="l-en">Lomonosov Moscow State University · Philosophy · undergraduate (from Sep 2026)</span>
           </dd>
-          <dt><span class="l-zh">方向</span><span class="l-ru">Направление</span><span class="l-en">Field</span></dt>
+          <dt><span class="l-zh">方向</span><span class="l-ru">Направления</span><span class="l-en">Fields</span></dt>
           <dd>
-            <span class="l-zh">法哲学 · 系统论</span>
-            <span class="l-ru">Философия права · системные исследования</span>
-            <span class="l-en">Philosophy of law · systems research</span>
+            <span class="l-zh">政治哲学 · 法哲学 · 伦理学 · 社会学</span>
+            <span class="l-ru">Политическая философия · философия права · этика · социология</span>
+            <span class="l-en">Political philosophy · philosophy of law · ethics · sociology</span>
           </dd>
           <dt><span class="l-zh">城市</span><span class="l-ru">Город</span><span class="l-en">City</span></dt>
-          <dd>
-            <span class="l-zh">莫斯科</span>
-            <span class="l-ru">Москва</span>
-            <span class="l-en">Moscow</span>
-          </dd>
+          <dd><span class="l-zh">莫斯科</span><span class="l-ru">Москва</span><span class="l-en">Moscow</span></dd>
           <dt><span class="l-zh">语言</span><span class="l-ru">Языки</span><span class="l-en">Languages</span></dt>
           <dd>中文 · Русский · English</dd>
+          <dt>MBTI</dt>
+          <dd>
+            <span class="l-zh">INTP-5w4（做过类型学研究，待发表）</span>
+            <span class="l-ru">INTP-5w4 (исследование типов — готовится к публикации)</span>
+            <span class="l-en">INTP-5w4 (a type-studies paper, forthcoming)</span>
+          </dd>
         </dl>
+        <p class="motto">
+          <span class="l-zh">「觉得有趣的文字」Allora Deciderai —— 汝之抉择。</span>
+          <span class="l-ru">«Любопытные слова»: Allora Deciderai — «тогда ты решишь».</span>
+          <span class="l-en">Words I find amusing: “Allora Deciderai” — “then you will decide”.</span>
+        </p>
+      </section>
+
+      <!-- 自我标签 -->
+      <section class="block">
+        <h2><span class="l-zh">自我标签</span><span class="l-ru">Ярлыки</span><span class="l-en">Self-labels</span></h2>
+        <p class="manual-lead">
+          <span class="l-zh">我喜欢见识世界的多样性。简单来说，我是：</span>
+          <span class="l-ru">Я люблю познавать многообразие мира. Короче говоря, я:</span>
+          <span class="l-en">I like seeing the world’s variety. In short, I am:</span>
+        </p>
+        <ul class="tag-cloud">
+          <li><span class="l-zh">在网易打过杂（2026.4–6）</span><span class="l-ru">подрабатывал в NetEase (2026.4–6)</span><span class="l-en">did odd jobs at NetEase (2026.4–6)</span></li>
+          <li><span class="l-zh">哲P、不知道多少线的哲学学者、不知名社会学者（SSPC 中学生哲学大会多届主创兼学术组、会务组、宣传组等成员）</span><span class="l-ru">«философ-самоучка», философ без строчки в рейтинге, неизвестный социолог (многократный соорганизатор Молодёжной философской конференции SSPC — академическая группа, оргкомитет, PR)</span><span class="l-en">a “philosophy hack”, a philosopher of no particular rank, an unknown sociologist (multiple-time organiser of the High-School Philosophy Conference SSPC — academic, logistics and PR teams)</span></li>
+          <li><span class="l-zh">厚颜无耻的初创公司 CEO</span><span class="l-ru">бесстыдный CEO стартапа</span><span class="l-en">shameless startup CEO</span></li>
+          <li><span class="l-zh">「拾遗补阙」（Asteria Ethics Lab）主理人</span><span class="l-ru">руководитель «Шии Буцюэ» (Asteria Ethics Lab)</span><span class="l-en">lead of Shiyi Buque (Asteria Ethics Lab)</span></li>
+          <li><span class="l-zh">中科院大连化物所勤杂工（？）</span><span class="l-ru">мастер на все руки в Даляньском институте химической физики КАН (?)</span><span class="l-en">handyman at the Dalian Institute of Chemical Physics, CAS (?)</span></li>
+          <li><span class="l-zh">原半岛晨报不知名编辑</span><span class="l-ru">бывший безымянный редактор Peninsula Morning Post</span><span class="l-en">former unknown editor at the Peninsula Morning Post</span></li>
+          <li><span class="l-zh">维基百科中文版责任编辑</span><span class="l-ru">ответственный редактор китайской Википедии</span><span class="l-en">managing editor of Chinese Wikipedia</span></li>
+          <li><span class="l-zh">中国无线电协会业余无线电分会持证会员，BI2TW 呼号持有者</span><span class="l-ru">лицензированный радиолюбитель CRAC, позывной BI2TW</span><span class="l-en">licensed amateur radio operator (CRAC), callsign BI2TW</span></li>
+          <li><span class="l-zh">若干奇妙共创的发起者、主创</span><span class="l-ru">инициатор и автор нескольких странных коллабораций</span><span class="l-en">initiator and co-creator of several curious collaborations</span></li>
+          <li><span class="l-zh">「繁星」哲学伦理学工坊成员</span><span class="l-ru">участник философско-этической мастерской «Фаньсин»</span><span class="l-en">member of the Fanxing philosophy &amp; ethics workshop</span></li>
+          <li><span class="l-zh">「浅拾清欢」文学社社长</span><span class="l-ru">председатель литературного общества «Цяньши Цинхуань»</span><span class="l-en">head of the Qianshi Qinghuan literary society</span></li>
+          <li><span class="l-zh">「思哲」辩论社社长</span><span class="l-ru">капитан дебатного клуба «Сычжэ»</span><span class="l-en">captain of the Sizhe debate club</span></li>
+          <li><span class="l-zh">中国棋协围棋业余一段</span><span class="l-ru">1-й любительский дан по го (Китайская ассоциация го)</span><span class="l-en">Chinese Go Association — 1-dan amateur</span></li>
+          <li><span class="l-zh">二级运动员</span><span class="l-ru">спортсмен II разряда</span><span class="l-en">national second-class athlete</span></li>
+          <li><span class="l-zh">大连市旅游协会会员 · 初级导游</span><span class="l-ru">член Даляньской ассоциации туризма · гид начального уровня</span><span class="l-en">member of the Dalian Tourism Association · junior tour guide</span></li>
+          <li><span class="l-zh">术士</span><span class="l-ru">чернокнижник</span><span class="l-en">warlock</span></li>
+          <li><span class="l-zh">原射击队市队队员（？）</span><span class="l-ru">бывший член городской сборной по стрельбе (?)</span><span class="l-en">former member of the city shooting team (?)</span></li>
+          <li><span class="l-zh">某个数学奥赛拿过奖但是现在数学不及格的不知名人士（？）</span><span class="l-ru">безымянный человек с призом какой-то матолимпиады, который сейчас заваливает математику (?)</span><span class="l-en">an unknown person who once won a maths-olympiad prize and now fails maths (?)</span></li>
+          <li><span class="l-zh">退役杀手（划掉）</span><span class="l-ru">киллер на пенсии (зачёркнуто)</span><span class="l-en">retired assassin (struck through)</span></li>
+          <li><span class="l-zh">在各种不知名组织活跃的神秘人士（？）</span><span class="l-ru">загадочная личность, активная в разных безвестных организациях (?)</span><span class="l-en">mysterious figure active in various obscure organisations (?)</span></li>
+          <li><span class="l-zh">繁体中文与古文使用者</span><span class="l-ru">пишу на традиционном китайском и вэньяне</span><span class="l-en">user of Traditional Chinese and Classical Chinese</span></li>
+        </ul>
+        <p class="aside">
+          <span class="l-zh">——等等，这里好像站不下这么多人？</span>
+          <span class="l-ru">— и так далее. Кажется, здесь не поместится столько людей?</span>
+          <span class="l-en">— and so on. Wait, there isn’t room for that many people here, is there?</span>
+        </p>
+      </section>
+
+      <!-- 哲学 -->
+      <section class="block">
+        <h2><span class="l-zh">哲学</span><span class="l-ru">Философия</span><span class="l-en">Philosophy</span></h2>
+        <div class="prose">
+          <p class="l-zh">超级喜欢哲学，大概是政治哲学、法哲学、伦理学方向。哲学是实践的哲学。（SSPC 永远不死）</p>
+          <p class="l-ru">Очень люблю философию — пожалуй, политическая философия, философия права и этика. Философия — практическая философия. (SSPC не умрёт никогда.)</p>
+          <p class="l-en">I love philosophy — political philosophy, philosophy of law and ethics, roughly. Philosophy is practical philosophy. (SSPC never dies.)</p>
+
+          <p class="l-zh">中学生哲学大会（SSPC）：第 7–10 届学术组 / 会务组 / 宣传组；第 7 届发言成员，小论文获 SSPC7 学术奖；第 8 届华北分会发言成员，上海分会学术组、浙江分会学术组 / 会务组；SSPCZ 会务组 / 学术组；SSPC 上海学术组。</p>
+          <p class="l-ru">Молодёжная философская конференция (SSPC): 7–10-е созывы — академическая группа / оргкомитет / PR; спикер 7-го созыва, короткая статья получила академическую премию SSPC7; 8-й созыв — спикер отделения Северного Китая, академическая группа Шанхайского отделения, академическая группа и оргкомитет Чжэцзянского отделения; SSPCZ — оргкомитет / академическая группа; Шанхайская академическая группа SSPC.</p>
+          <p class="l-en">High-School Philosophy Conference (SSPC): editions 7–10, academic / logistics / PR teams; speaker at the 7th, short paper received the SSPC7 academic award; 8th — speaker for the North China branch, academic team of the Shanghai branch, academic and logistics teams of the Zhejiang branch; SSPCZ logistics / academic team; SSPC Shanghai academic team.</p>
+
+          <p class="l-zh">「繁星」哲学伦理学工坊成员；「浅拾清欢」文学社社长；「思哲」辩论社社长；2025 年在上海祐曦教育开发并讲授中学生哲学思维训练课程。</p>
+          <p class="l-ru">Участник мастерской «Фаньсин»; председатель литературного общества «Цяньши Цинхуань»; капитан дебатного клуба «Сычжэ»; в 2025 году разработал и преподавал курс философского мышления для школьников в Shanghai Youxi Education.</p>
+          <p class="l-en">Member of the Fanxing philosophy &amp; ethics workshop; head of the Qianshi Qinghuan literary society; captain of the Sizhe debate club; in 2025 designed and taught a philosophy-thinking course for secondary-school students at Shanghai Youxi Education.</p>
+        </div>
+      </section>
+
+      <!-- 足球 -->
+      <section class="block">
+        <h2><span class="l-zh">足球</span><span class="l-ru">Футбол</span><span class="l-en">Football</span></h2>
+        <div class="prose">
+          <p class="l-zh">主队大连人。大概是 2022 年开始看球，到现在已经四五年了（？）。参与共创球迷组织「大连蓝翼 BLUEWINGS」。</p>
+          <p class="l-ru">Моя команда — «Далянь Жэнь». Болею примерно с 2022 года — уже года четыре-пять (?). Соорганизатор фанатского объединения «Далянь Ланьи BLUEWINGS».</p>
+          <p class="l-en">My club is Dalian Ren (Dalian Pro). I’ve been following them since about 2022 — four or five years now (?). Co-creator of the supporters’ group Dalian Bluewings (BLUEWINGS).</p>
+        </div>
+      </section>
+
+      <!-- 运动 -->
+      <section class="block">
+        <h2><span class="l-zh">运动</span><span class="l-ru">Спорт</span><span class="l-en">Sport</span></h2>
+        <div class="prose">
+          <p class="l-zh">喜欢各种运动（但都很偏门）：围棋（业余一段，曾经打过省赛）、射击（原市队队员）、国家二级运动员。</p>
+          <p class="l-ru">Люблю всякий спорт — но всё больше необычный: го (1-й любительский дан, играл на провинциальных турнирах), стрельба (бывший член городской сборной), спортсмен II разряда.</p>
+          <p class="l-en">I like all kinds of sports — mostly the obscure ones: Go (1-dan amateur, played at provincial level), shooting (former city-team member), national second-class athlete.</p>
+        </div>
+      </section>
+
+      <!-- 小成果 -->
+      <section class="block">
+        <h2><span class="l-zh">小成果</span><span class="l-ru">Маленькие достижения</span><span class="l-en">Small results</span></h2>
+        <div class="prose">
+          <p class="l-zh">整了篇论文，挺水的（大家凑合看个开头）；某篇不知名小论文获中学生哲学大会 SSPC7 的学术奖；小时候打数奥，省二（完全没有准备）；做过网页设计和平面设计。</p>
+          <p class="l-ru">Написал статью — так себе (но начало ничего); одна малоизвестная статейка получила академическую премию SSPC7; в детстве — второй приз провинциальной олимпиады по математике (без всякой подготовки); делал веб-дизайн и графический дизайн.</p>
+          <p class="l-en">I wrote a paper — rather watery (do read the opening); one obscure short paper won the SSPC7 academic award; as a kid — second prize at a provincial maths olympiad (with no preparation); I’ve done web and graphic design.</p>
+
+          <p class="l-zh">最近把「拾遗补阙」（Asteria Ethics Lab）做了出来——AI 论文检测，帮学生找出引用缺口和没被论证支撑的句子：2026 年 5 月清客松三等奖，2026 年 12 月正式站上线。欢迎来玩：<a href="https://www.asteriaethicslab.top/" target="_blank" rel="noopener">asteriaethicslab.top ↗</a></p>
+          <p class="l-ru">Недавно сделал «Шии Буцюэ» (Asteria Ethics Lab) — ИИ-проверка академических работ: находит пробелы в цитировании и утверждения без аргументов. 3-е место на хакатоне «Цинкэсун» (май 2026), рабочая версия запущена в декабре 2026. Заходите: <a href="https://www.asteriaethicslab.top/" target="_blank" rel="noopener">asteriaethicslab.top ↗</a></p>
+          <p class="l-en">Recently I built Shiyi Buque (Asteria Ethics Lab) — an AI academic-paper checker that catches citation gaps and claims left without argument: 3rd prize at the Qingkesong hackathon (May 2026), public site launched December 2026. Come try it: <a href="https://www.asteriaethicslab.top/" target="_blank" rel="noopener">asteriaethicslab.top ↗</a></p>
+        </div>
+      </section>
+
+      <!-- 常在哪儿 -->
+      <section class="block">
+        <h2><span class="l-zh">一般在哪儿玩</span><span class="l-ru">Где меня найти</span><span class="l-en">Where I hang out</span></h2>
+        <div class="prose">
+          <p class="l-zh">中科院大连化物所常驻嘉宾——平常去化物所和各种局溜达，目前在整一些社群烂活（SSPC）。</p>
+          <p class="l-ru">Постоянный гость Даляньского института химической физики КАН — обычно шатаюсь по институтам и всяким бюро, сейчас вожусь с общественными «шалостями» (SSPC).</p>
+          <p class="l-en">A regular at the Dalian Institute of Chemical Physics, CAS — I wander around institutes and offices; currently busy with some community mischief (SSPC).</p>
+
+          <p class="l-zh">维基百科中文区资深编辑，喜欢完善人类知识库（这才是互联网精神啊喂）。</p>
+          <p class="l-ru">Старший редактор китайского раздела Википедии: люблю дополнять общечеловеческую базу знаний (вот он, дух интернета!).</p>
+          <p class="l-en">Senior editor in the Chinese Wikipedia community: I like completing humanity’s knowledge base (that’s the spirit of the internet, come on).</p>
+
+          <p class="l-zh">有自己的创业项目：大连逍遥游咨询服务有限公司（全公司就我一个人努力打拼）——文旅、咨询、策展等方向，万事屋，什么都干，目前主要是文旅；也在做「拾遗补阙」（Asteria Ethics Lab，AI 论文检测，「繁星」哲学伦理学工坊的子项目）。目前有天使投，已签订合作意向和先期 10+ 企业和组织。（希望「繁星」和「拾遗补阙」走的更远）</p>
+          <p class="l-ru">Свой стартап: «Далянь Сяояоу консалтинг» (всю компанию тяну в одиночку) — культурный туризм, консалтинг, кураторство: «мастерская на все руки», берёмся за всё, сейчас в основном туризм; а ещё «Шии Буцюэ» (Asteria Ethics Lab) — ИИ-проверка академических работ, подпроект мастерской «Фаньсин». Есть ангельские инвестиции, подписаны письма о намерениях с 10+ компаниями и организациями. (Надеюсь, «Фаньсин» и «Шии Буцюэ» пойдут дальше.)</p>
+          <p class="l-en">A startup of my own: Dalian Xiaoyaoyou Consulting (the whole company is me) — cultural tourism, consulting, curation: a “do-everything shop”; nowadays mostly tourism, plus Shiyi Buque (Asteria Ethics Lab) — AI academic-paper checking, a sub-project of the Fanxing philosophy &amp; ethics workshop. Angel-funded; letters of intent signed with 10+ companies and organisations. (Hope Fanxing and Shiyi Buque go far.)</p>
+
+          <p class="l-zh">干过最有意义的事：支援地方基础教育（支教，广西）。</p>
+          <p class="l-ru">Самое осмысленное, что делал: поддержка местного школьного образования (добровольное преподавание, Гуанси).</p>
+          <p class="l-en">The most meaningful thing I’ve done: supporting local school education (volunteer teaching, Guangxi).</p>
+
+          <p class="l-zh">干过的奇妙小活：半岛晨报的记者（？）、文旅局常客（？）、策划了 N 多漫展和线上线下的活动及展会（？）、SSPCZ 会务组 / 学术组、SSPC 8/9/10 学术组、SSPC 上海学术组。</p>
+          <p class="l-ru">Странные подработки: корреспондент Peninsula Morning Post (?), завсегдатай бюро туризма (?), куча фестивалей и офлайн/онлайн-ивентов (?), оргкомитет / академическая группа SSPCZ, академические группы SSPC 8/9/10, Шанхайская академическая группа SSPC.</p>
+          <p class="l-en">Odd jobs: reporter at the Peninsula Morning Post (?), a regular at the tourism bureau (?), N anime conventions and online/offline events organised (?), SSPCZ logistics / academic team, SSPC 8/9/10 academic teams, SSPC Shanghai academic team.</p>
+        </div>
+      </section>
+
+      <!-- 业余无线电 -->
+      <section class="block">
+        <h2><span class="l-zh">业余无线电</span><span class="l-ru">Радиолюбительство</span><span class="l-en">Amateur radio</span></h2>
+        <div class="prose">
+          <p class="l-zh">中国无线电协会业余无线电分会持证会员，呼号 BI2TW。欢迎来找我换卡！</p>
+          <p class="l-ru">Член Китайской радиолюбительской ассоциации (CRAC), позывной BI2TW. Приходите меняться QSL-карточками!</p>
+          <p class="l-en">Licensed member of CRAC, callsign BI2TW. Come swap QSL cards!</p>
+
+          <p class="l-zh">5·5 节设台：大连星空业余无线电俱乐部，大连小平岛。架设了三部短波电台（正 V 和八木天线）和若干部 U/V 段手台，当天通联到了日本、韩国、俄罗斯等多个国家的电台。大家在活动中互相学习、交流经验，增进了彼此友谊，推广了业余无线电运动。—— DE BI2TW 73</p>
+          <p class="l-ru">Полевой день 5.5: радиоклуб «Далянь Синкун», Сяопиндао (Далянь). Развернули три КВ-станции (антенны «прямая V» и «волновой канал») и несколько УКВ-портативок; в тот день связались с Японией, Кореей, Россией и другими странами. Учились друг у друга, делились опытом, крепили дружбу и популяризировали радиолюбительство. — DE BI2TW 73</p>
+          <p class="l-en">5·5 field day: Dalian Xingkong amateur radio club, Xiaopingdao, Dalian. Three HF stations (inverted-V and Yagi antennas) and several V/U handhelds; that day we worked Japan, Korea, Russia and more. We learned from each other, swapped experience, made friends and promoted amateur radio. — DE BI2TW 73</p>
+        </div>
+      </section>
+
+      <!-- 二次元、游戏、亚文化 -->
+      <section class="block">
+        <h2><span class="l-zh">二次元、游戏、亚文化</span><span class="l-ru">Аниме, игры, субкультуры</span><span class="l-en">Anime, games, subcultures</span></h2>
+        <div class="prose">
+          <p class="l-zh">二刺猿。玩一些小众又大众的游戏；看一些老番和国漫，时间不多；纪录片（在飞机上看《空中浩劫》）。游戏：P 社战犯、WT/WOT、战地系列……跑团：有自己的社群，可以带些朋友玩（圣杯战争？），没时间跑也欢迎来开卡。文游：欢迎加入「云中文游」——目前是共创之一，欢迎来玩我的文游（稳定产出、也稳定咕）。二次元浓度还挺高。</p>
+          <p class="l-ru">Анимешник. Играю в нишевые-но-популярные игры; смотрю старые аниме и китайские мультсериалы, времени мало; документалки («Авиакатастрофы» в самолёте). Игры: пацифик Paradox, WT/WOT, Battlefield… Настольные ролевые: есть свой клуб, могу провести партию для друзей (Война за Святой Грааль?); нет времени играть — милости просим на создание персонажа. Текстовые игры: заходите в «Юньчжун Вэнью» — один из соавторов, играйте в мою (стабильно выдаю, стабильно забиваю). Концентрация аниме довольно высокая.</p>
+          <p class="l-en">Anime person. I play games that are niche yet mainstream; watch old anime and Chinese animation, not much time for it; documentaries (Air Crash Investigation on a plane). Games: Paradox, WT/WOT, Battlefield… Tabletop RPGs: I have a group, can run a session for friends (a Holy Grail War?); if you have no time to play — come roll a character. Text games: join “Yunzhong Wenyu” — I’m one of the co-creators, try my text game (steady output, steady delays). Anime levels: quite high.</p>
+        </div>
+      </section>
+
+      <!-- 如何和我相处 -->
+      <section class="block">
+        <h2><span class="l-zh">如何和我相处</span><span class="l-ru">Как со мной общаться</span><span class="l-en">How to get along with me</span></h2>
+        <div class="likes">
+          <div class="yes">
+            <h3><span class="l-zh">喜</span><span class="l-ru">Нравится</span><span class="l-en">Likes</span></h3>
+            <ul>
+              <li><span class="l-zh">带着问题来找我讨论</span><span class="l-ru">приходить ко мне с вопросом — обсудить</span><span class="l-en">come to me with a question to discuss</span></li>
+              <li><span class="l-zh">付出相同的价值认真交往</span><span class="l-ru">отдавать столько же, серьёзно относиться к общению</span><span class="l-en">equal investment and serious engagement</span></li>
+              <li><span class="l-zh">一起出去玩（压马路）</span><span class="l-ru">гулять вместе (просто ходить по улицам)</span><span class="l-en">hanging out together (aimless walks)</span></li>
+              <li><span class="l-zh">一起做事</span><span class="l-ru">делать что-то вместе</span><span class="l-en">doing things together</span></li>
+              <li><span class="l-zh">精神分析对方</span><span class="l-ru">психоанализировать друг друга</span><span class="l-en">psychoanalysing each other</span></li>
+              <li><span class="l-zh">擂台式交流</span><span class="l-ru">«ринговая» дискуссия — словесный спарринг</span><span class="l-en">sparring-style debate</span></li>
+              <li><span class="l-zh">做事契情契机契理，负责任，处正位谋正事</span><span class="l-ru">делать дело вовремя и по-человечески: ответственно, на своём месте и за своим делом</span><span class="l-en">doing things properly: with care, responsibly, in the right seat for the right task</span></li>
+              <li><span class="l-zh">不妄自菲薄</span><span class="l-ru">не прибедняться</span><span class="l-en">not underselling yourself</span></li>
+            </ul>
+          </div>
+          <div class="no">
+            <h3><span class="l-zh">不喜</span><span class="l-ru">Не нравится</span><span class="l-en">Dislikes</span></h3>
+            <ul>
+              <li><span class="l-zh">虚伪，功利性太强（闻谤而怒，见誉而喜，汝万万不能）</span><span class="l-ru">фальшь и корысть («гневаться на хулу и радоваться хвале — так вам отнюдь нельзя»)</span><span class="l-en">hypocrisy and excessive instrumentality (“angry at slander, delighted by praise — you must certainly not”)</span></li>
+              <li><span class="l-zh">过于笨蛋（？）</span><span class="l-ru">слишком глупые люди (?)</span><span class="l-en">being too stupid (?)</span></li>
+              <li><span class="l-zh">没有分寸感（不要在我不熟悉的时候过于侵犯我的个人空间？）</span><span class="l-ru">отсутствие чувства такта (не лезьте в моё личное пространство, пока мы не близки?)</span><span class="l-en">no sense of boundaries (don’t invade my personal space before we’re close?)</span></li>
+              <li><span class="l-zh">对任何东西不尊重（尤其是我的家人！！！）</span><span class="l-ru">неуважение к чему бы то ни было (особенно к моей семье!!!)</span><span class="l-en">disrespect for anything (especially my family!!!)</span></li>
+              <li><span class="l-zh">吵，大呼小叫的扎堆出现的人：如果你是那种爱拍手势舞、爱在日常中说网络用语、爱扎堆蛐蛐别人、爱扎堆搞什么「友谊归属感」、爱说「那咋了」，那请你自己避雷我</span><span class="l-ru">шумные сборища крикунов: если ты любишь снимать «руки в танце», сыпать сетевой мемной речью, стайкой сплетничать, изображать «чувство дружбы» и говорить «ну и что» — держись от меня подальше</span><span class="l-en">loud, clustered, screaming crowds: if you love hand-dance videos, net slang in daily speech, cliques gossiping, performative “belonging”, and “so what?” — please stay away from me</span></li>
+              <li><span class="l-zh">妄下定论妄自菲薄，不负责任</span><span class="l-ru">поспешные выводы, самоуничижение, безответственность</span><span class="l-en">jumping to conclusions, self-deprecation, irresponsibility</span></li>
+              <li><span class="l-zh">追星的同学不要在我面前说你家哥哥有多帅，我对此一点兴趣没有</span><span class="l-ru">фанаты: не рассказывайте мне, какой красавчик ваш кумир, мне это совершенно неинтересно</span><span class="l-en">stans: don’t tell me how handsome your idol is — I truly couldn’t care less</span></li>
+              <li><span class="l-zh">最重要的是，要真诚，守信用，说话算话</span><span class="l-ru">главное — быть искренним, держать слово, сказал — сделал</span><span class="l-en">most important: sincerity, keeping your word</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="prose">
+          <p class="l-zh">大概是这样。曾经遇到过这样的人，那段经历简直像梦魇一样。希望大家可以尊重彼此的喜好，适度且亲密的相处。</p>
+          <p class="l-ru">Примерно так. Я встречал таких людей — тот опыт был сущим кошмаром. Надеюсь, мы будем уважать чужие вкусы и общаться в меру и по-доброму.</p>
+          <p class="l-en">Roughly that. I’ve met such people — the experience was like a nightmare. I hope we can respect each other’s tastes and keep our company moderate and close.</p>
+        </div>
+        <p class="motto">
+          <span class="l-zh">「想好了再说话」</span>
+          <span class="l-ru">«Сначала подумай, потом говори»</span>
+          <span class="l-en">“Think before you speak.”</span>
+        </p>
+      </section>
+
+      <!-- 音乐 -->
+      <section class="block">
+        <h2><span class="l-zh">音乐</span><span class="l-ru">Музыка</span><span class="l-en">Music</span></h2>
+        <div class="prose">
+          <p class="l-zh">某不知名鼓手，纯属图一乐。</p>
+          <p class="l-ru">Безымянный барабанщик — просто ради удовольствия.</p>
+          <p class="l-en">Some unknown drummer — purely for fun.</p>
+        </div>
+        <blockquote class="quote" lang="de" cite="Schiller / Beethoven">
+          <p>Freude, schöner Götterfunken,<br>Tochter aus Elysium,<br>Wir betreten feuertrunken,<br>Himmlische, dein Heiligtum!<br>Deine Zauber binden wieder,<br>Was die Mode streng geteilt;<br>Alle Menschen werden Brüder,<br>Wo dein sanfter Flügel weilt.</p>
+          <cite><span class="l-zh">席勒《欢乐颂》</span><span class="l-ru">Фридрих Шиллер, «Ода к радости»</span><span class="l-en">Friedrich Schiller, “Ode to Joy”</span></cite>
+        </blockquote>
+      </section>
+
+      <!-- 其他想说的 -->
+      <section class="block">
+        <h2><span class="l-zh">其他想说的</span><span class="l-ru">Что ещё сказать</span><span class="l-en">A last word</span></h2>
+        <div class="prose">
+          <p class="l-zh">承蒙厚爱，不胜感激。未尽之业，还望海涵。</p>
+          <p class="l-ru">Благодарю за внимание — тронут до глубины души. За незавершённые дела — прошу снисхождения.</p>
+          <p class="l-en">Thank you for your kindness — most grateful. For all that remains unfinished — please bear with me.</p>
+        </div>
+        <p class="motto">
+          <span class="l-zh">Беспечный Макс —— 自由、野望、真理；学习、思考、实践。</span>
+          <span class="l-ru">Беспечный Макс — свобода, амбиции, истина; учиться, думать, действовать.</span>
+          <span class="l-en">Беспечный Макс (Carefree Max) — freedom, ambition, truth; learn, think, act.</span>
+        </p>
+        <p class="aside">
+          <span class="l-zh">修订：开元 4723 年二月廿二</span>
+          <span class="l-ru">Редакция: 22-й день 2-го месяца, 4723 г. (эпоха Кайюань)</span>
+          <span class="l-en">Revised: 22nd day of the 2nd month, year 4723 (Kaiyuan era)</span>
+        </p>
       </section>
 
       <section class="block">
@@ -108,6 +338,7 @@
         <ul class="contact-list">
           <li><a href="https://github.com/Ningqifeng2026" target="_blank" rel="noopener">GitHub · @Ningqifeng2026 ↗</a></li>
           <li><a href="https://lean-cn-law.com/" target="_blank" rel="noopener">lean-cn-law.com ↗</a></li>
+          <li><a href="https://www.asteriaethicslab.top/" target="_blank" rel="noopener">拾遗补阙 · asteriaethicslab.top ↗</a></li>
         </ul>
       </section>
     </div>
