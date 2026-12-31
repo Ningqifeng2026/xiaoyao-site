@@ -1,5 +1,21 @@
 /* xiaoyao.su — manuscript-paper multipage site (米白稿纸 + 蓝) */
 
+/* 思源宋体 / Noto Serif SC（SIL OFL 1.1，见 fonts/OFL.txt）—— 按本站用字子集化的 woff2 */
+@font-face {
+  font-family: "XY Song";
+  src: url("fonts/noto-serif-sc-400.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "XY Song";
+  src: url("fonts/noto-serif-sc-700.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   --paper: #f5f1e4;
   --paper-high: #faf7ed;
@@ -15,7 +31,7 @@
   --sky-soft: #dde9f2;
   --grid: rgba(46, 92, 138, .08);
   --max: 960px;
-  --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", serif;
+  --font-serif: "XY Song", "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", serif;
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Helvetica Neue", Arial, sans-serif;
   --font-mono: ui-monospace, "SF Mono", "Cascadia Code", "JetBrains Mono", Consolas, "Liberation Mono", monospace;
 }

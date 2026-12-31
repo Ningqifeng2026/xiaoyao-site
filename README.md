@@ -16,7 +16,8 @@
 - `experience.html` — 经历: образование, работа и стажировки, организации и мероприятия, сертификаты
 - `notes.html` — 笔记: заметки (пока пусто)
 - `about.html` — 关于: «逍遥的个人说明书» — кратко, факты, теги, философия, увлечения, как со мной общаться, контакты
-- `style.css` — общие стили, бумажная сетка, адаптив (брейкпоинты 860 / 820 / 520 px)
+- `style.css` — общие стили, бумажная сетка, адаптив (брейкпоинты 860 / 820 / 520 px). Шрифты: китайский — `XY Song` (子集化 Noto Serif SC / 思源宋体 woff2 в `fonts/`, SIL OFL 1.1), латиница — системные (Palatino Linotype / Iowan Old Style…), моно — Cascadia Code / Consolas
+- `fonts/` — `noto-serif-sc-400.woff2`, `noto-serif-sc-700.woff2` (подмножество под символы сайта), `OFL.txt` (лицензия). Если добавили новые иероглифы, пересобрать subset (fontTools `pyftsubset --text-file=… --flavor=woff2`)
 - `main.js` — переключатель языка 中 / Ру / En (работает на всех страницах)
 - `favicon.svg` — синяя печать «逍»
 - `CNAME` — `xiaoyao.su`
@@ -31,5 +32,6 @@
 ## Деплой
 
 Push в `main` → GitHub Pages автоматически публикует корень репозитория.
+GitHub Pages кэширует ассеты на 10 минут (`Cache-Control: max-age=600`), поэтому после правки `style.css` нужно поднять `?v=…` в `<link rel="stylesheet">` на всех страницах — иначе браузеры увидят старый CSS.
 
 DNS (Beget): A `@` → 185.199.108–111.153; AAAA `@` → 2606:50c0:8000–8003::153; CNAME `www` → `ningqifeng2026.github.io`.
